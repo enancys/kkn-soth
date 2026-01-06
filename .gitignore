@@ -1,0 +1,12 @@
+# Laravel
+/backend-ebancong/vendor
+/backend-ebancong/node_modules
+/backend-ebancong/.env
+/backend-ebancong/storage/*.key
+
+# Flutter
+/ebancong/build
+/ebancong/.dart_tool
+/ebancong/.idea
+/ebancong/.packages
+/ebancong/pubspec.lock
